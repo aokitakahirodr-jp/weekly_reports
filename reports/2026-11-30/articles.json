@@ -1,0 +1,135 @@
+{
+  "issue_date": "2026-11-30",
+  "show_name": "週刊・小児血液腫瘍ラジオ",
+  "format": {
+    "style": "2話者の対話形式（ナオ×マキ先生）",
+    "topics": 3,
+    "take_home_per_topic": 3
+  },
+  "search": {
+    "query": "設定欄クエリはMCPの演算子上限(20)を超えるため、腫瘍・移植系と血液疾患系の2つに分割し、Review/RCT/Clinical Trial/Guideline で絞り込み（前号と同方式）",
+    "datetype": "edat",
+    "date_from": "2026-11-23",
+    "date_to": "2026-11-30",
+    "hits_unfiltered_combined": 286,
+    "hits_oncology_filtered": 29,
+    "hits_hematology_filtered": 21,
+    "unique_candidates_reviewed": 49
+  },
+  "selected": [
+    {
+      "pmid": "43091069",
+      "title": "Tandem Versus Single Autologous Stem Cell Transplantation for High-Risk Neuroblastoma: A Systematic Review and Meta-Analysis.",
+      "journal": "Journal of Clinical Medicine",
+      "date": "2026-11-18",
+      "authors": "Park YR, Yang EJ, Park SS, et al. (Pusan National University Children's Hospital)",
+      "type": "Systematic review & meta-analysis (1 RCT + 4 non-randomized studies, 657 patients; GRADE)",
+      "doi": "10.3390/jcm15229036",
+      "one_line": "高リスク神経芽腫の地固めで、タンデム自家移植は単回移植より無イベント生存をおそらく改善する（統合HR 0.66、中等度の確実性）が、全生存への効果は不確実。",
+      "summary": "高リスク神経芽腫の地固め療法として、大量化学療法＋自家造血幹細胞移植を2回連続で行うタンデム移植と単回移植を比較した研究を統合。4データベースを2026年10月2日に検索し、5研究（RCT 1本＋非ランダム化研究4本、657例）を採用、うち4研究（631例）を統合した。RCTでのEFSのHRは0.67（95%CI 0.49–0.92）、適格な非ランダム化研究でも0.65（0.43–0.99）で、統合HRは0.66（0.51–0.85、I²=0%）、3年時点で100人あたり約13人多く無イベントとなる計算。OSの統合HRは0.82（0.57–1.17、2研究）で不確実。再発例・成人を含む登録データを加えるとEFSのHRは0.82（0.56–1.19）に弱まった。確実性はEFSが中等度、OSが低い。抗GD2免疫療法下での上乗せや、ブスルファン/メルファラン単回移植との比較は未検証。",
+      "take_home": [
+        "タンデム移植で無イベント生存はおそらく改善（統合HR 0.66、3年で100人あたり約13人多く無イベント、確実性は中等度）。",
+        "全生存への効果は不確実（統合HR 0.82、信頼区間が1をまたぐ、確実性は低い）。",
+        "抗GD2免疫療法時代やブスルファン/メルファラン単回移植との比較は未検証。晩期毒性とのバランスを個別に検討する必要。"
+      ],
+      "url": "https://doi.org/10.3390/jcm15229036"
+    },
+    {
+      "pmid": "43104906",
+      "title": "Impact of KIT mutations on prognosis in pediatric acute myeloid leukemia with RUNX1::RUNX1T1 fusion: a systematic review and meta-analysis.",
+      "journal": "Frontiers in Oncology",
+      "date": "2026 (epub 2026-11-13)",
+      "authors": "Yan J, Su J, Li X, et al.",
+      "type": "Systematic review & meta-analysis (9 retrospective cohorts; PROSPERO CRD420251243028)",
+      "doi": "10.3389/fonc.2026.1957822",
+      "one_line": "小児の RUNX1::RUNX1T1 陽性AMLで、KIT変異はEFS（HR 2.69）・OS（HR 3.06）の不良と関連。ただし後ろ向き研究のみで異質性が大きい。",
+      "summary": "一般に予後良好とされるコア結合因子AMLのうち、t(8;21)/RUNX1::RUNX1T1 を持つ小児例に限定し、KIT変異の予後的意義を統合。成人混合・CBFB::MYH11混合データは除外した。日本・中国・イタリア・インド・オランダの後ろ向きコホート9研究を採用。EFS（7解析）のHRは2.69（95%CI 1.44–5.01、I²=79.3%）、OS（9解析）のHRは3.06（1.64–5.69、I²=57.2%）。OSは1研究除外で異質性0%、HR 3.91（2.43–6.29）。限界として、治療内容（シタラビン量、ゲムツズマブ・オゾガマイシンの有無等）の不均一、変異部位（エクソン17/8）や変異アレル量の未区別、単変量/多変量HRの混在、研究数が少なく出版バイアス検定の検出力が低い点が挙げられる。抄録は「2103例」とするが、本文では2103は検索で得た文献記録数として示されており、症例数は原著の表で確認を推奨。",
+      "take_home": [
+        "小児 RUNX1::RUNX1T1 陽性AMLで、KIT変異はEFS（HR 2.69）・OS（HR 3.06）の不良と関連。",
+        "後ろ向き研究のみで、治療内容・変異部位の違いによる異質性が大きい（EFSのI²=79%）。",
+        "変異部位別の解析と治療を揃えた多施設前向き研究が課題。KIT標的治療やGOによる克服はまだ検証段階。"
+      ],
+      "url": "https://doi.org/10.3389/fonc.2026.1957822"
+    },
+    {
+      "pmid": "43093357",
+      "title": "Hydroxyurea Pharmacokinetics and Precision Dosing in Sickle Cell Disease: A Scoping Review.",
+      "journal": "Pharmaceuticals (Basel)",
+      "date": "2026-11-08",
+      "authors": "Mohamed A, Al-Qassabi J, Salman B, et al. (Oman)",
+      "type": "Scoping review (PRISMA-ScR; 27 studies, 2005–2026)",
+      "doi": "10.3390/ph19111772",
+      "one_line": "鎌状赤血球症のヒドロキシウレアは曝露量の個人差が約40–45%。体重と腎機能が主因で、モデルに基づく精密投与は有望だが前向き検証が必要。",
+      "summary": "鎌状赤血球症の疾患修飾療法の中心であるヒドロキシウレアについて、薬物動態（PK）、PK-PD関係、曝露の決定因子、薬理モデル、PKガイド投与を扱う27研究（2005–2026年、小児・成人）を整理。吸収は速く（Tmax 0.73–1.7時間）、半減期は1.7–2.9時間と短く、全身曝露の個人間変動係数は約40–45%。体重と腎機能が最も一貫した決定因子で、腎機能低下はクリアランス低下・曝露増加と関連。母集団PKモデルやPBPKモデルでよく記述でき、PKガイド投与は最大耐用量到達までの時間短縮と血液学的反応の改善の可能性を示した。一方、曝露–効果・曝露–毒性の関係や、患者にとって意味のある臨床アウトカムとの結びつきは不十分で、多様な集団での前向き外部検証が日常診療導入の前提とされる。",
+      "take_home": [
+        "ヒドロキシウレアは吸収が速く半減期が短い（1.7–2.9時間）が、曝露量の個人差は約40–45%。",
+        "曝露を左右する主因は体重と腎機能。腎機能低下で曝露が増える。",
+        "モデルに基づく精密投与（MIPD）は最大耐用量到達を早める可能性があるが、効果・毒性の目標値確立と前向き検証が必要。"
+      ],
+      "url": "https://doi.org/10.3390/ph19111772"
+    }
+  ],
+  "not_selected_this_week": [
+    {
+      "pmid": "43086962",
+      "title": "Prevalence of psychological distress among family caregivers of children with cancer: a systematic review and meta-analysis.",
+      "journal": "BMC Psychology",
+      "reason": "養育者の不安・抑うつ有病率は約25–27%と重要だが、前号でデジタル支援（支持療法）を扱ったため今回は治療・病態系を優先。次号以降の候補。"
+    },
+    {
+      "pmid": "43079300",
+      "title": "Exercise intervention in childhood and adolescence hematopoietic stem cell transplantation: the Henkō trial-rationale and design.",
+      "journal": "BMC Cancer",
+      "reason": "RCTのプロトコール論文で結果未発表のため見送り。"
+    },
+    {
+      "pmid": "43079656",
+      "title": "Safety of placenta MSC-derived exosomes in steroid-resistant acute GVHD: phase I clinical trial.",
+      "journal": "Stem Cell Research & Therapy",
+      "reason": "第I相・少数例で主に成人、小児領域への関連が限定的。"
+    },
+    {
+      "pmid": "43081823",
+      "title": "Mature B-cell Non-Hodgkin Lymphomas in Children and Young Adults: The Same Diseases as in Adults or Distinct Entities?",
+      "journal": "Cesk Patol",
+      "reason": "病理学的ナラティブレビューで、今週は定量的統合研究を優先。"
+    },
+    {
+      "pmid": "43076945",
+      "title": "Prevalence, etiology, and trajectory of anemia in pediatric inflammatory bowel disease: a systematic review and meta-analysis.",
+      "journal": "European Journal of Pediatrics",
+      "reason": "前号で鉄欠乏性貧血を扱ったため主題の重複を回避。"
+    },
+    {
+      "pmid": "43100750",
+      "title": "Global prevalence of iron deficiency and iron-deficiency anemia among adolescents: a systematic review and meta-analysis.",
+      "journal": "Frontiers in Medicine",
+      "reason": "前号の鉄補充コクランレビューと主題が重複。"
+    },
+    {
+      "pmid": "43083992",
+      "title": "Recent advances in gene therapy for hemophilia.",
+      "journal": "International Journal of Hematology",
+      "reason": "ナラティブレビューで新規データに乏しい。"
+    },
+    {
+      "pmid": "43092118",
+      "title": "Next-Generation CAR-NK Cell Therapy for Leukemia.",
+      "journal": "Int J Mol Sci",
+      "reason": "前臨床中心のナラティブレビュー。"
+    },
+    {
+      "pmid": "43094610",
+      "title": "Precision Immunotherapy for Pediatric Medulloblastoma.",
+      "journal": "Biomolecules",
+      "reason": "ナラティブレビューで臨床データの統合ではない。"
+    },
+    {
+      "pmid": "43090061",
+      "title": "Antineoplastic drug exposure across B-cell precursor ALL initiation and relapse.",
+      "journal": "Pediatric Hematology and Oncology",
+      "reason": "興味深いが今週は無作為化/メタ解析レベルのエビデンスを優先。"
+    }
+  ],
+  "disclaimer": "本資料は情報提供を目的とした要約であり、医学的助言ではありません。必ず原著（PMID/DOI）をご確認ください。"
+}
