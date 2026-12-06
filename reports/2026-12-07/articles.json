@@ -1,0 +1,76 @@
+{
+  "issue_date": "2026-12-07",
+  "show_name": "週刊・小児血液腫瘍ラジオ",
+  "format": {"style": "2話者の対話形式（ナオ×マキ先生）", "topics": 3, "take_home_per_topic": 3},
+  "search": {
+    "query": "設定欄クエリはMCPの演算子上限を超えるため、腫瘍・移植系と血液疾患系の2つに分割し、Review/RCT/Clinical Trial/Guideline で絞り込み（前号と同方式）",
+    "datetype": "edat",
+    "date_from": "2026-11-30",
+    "date_to": "2026-12-07",
+    "hits_unfiltered_combined": 230,
+    "hits_oncology_filtered": 23,
+    "hits_hematology_filtered": 10,
+    "unique_candidates_reviewed": 31
+  },
+  "selected": [
+    {
+      "pmid": "43112967",
+      "title": "Does Neutropenic Diet Increase Gastrointestinal Complications in Haematopoietic Stem Cell Transplant Recipients? A Systematic Review and Meta-analysis.",
+      "journal": "Advances in Nutrition",
+      "date": "2026-11-30",
+      "authors": "Mandal S, Maji M, Dhali A, et al. (University of Nottingham)",
+      "type": "Systematic review & meta-analysis (RCT + comparative observational; 7 reports, 1,382 participants; children and adults)",
+      "doi": "10.1016/j.advnut.2026.100783",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112967/",
+      "one_line": "造血幹細胞移植後の好中球減少食（生もの制限食）は、自由食・食品衛生ベースの食事と比べて感染を減らさず、急性消化管GVHDの増加と関連する可能性。",
+      "summary": "移植後に広く用いられる好中球減少食（ND）を、自由食または食品衛生（food-safety）ベースの食事と比較したRCTと比較観察研究を統合。小児・成人を含む7報告1,382例。全感染はRR 1.08（95%CI 0.88–1.32）で差なし、RCTのみでもRR 0.92（0.69–1.22）。急性消化管GVHDは3研究295例でNDに多く（RR 1.86、1.10–3.16、I²=0%）、重症急性GVHDは有意差なし（RR 1.60、0.72–3.55）。血流感染（RR 0.84）、発熱性好中球減少（RR 1.08）、下痢、C. difficile検出、TPN必要性にも差はなく、栄養・患者報告アウトカムでもNDの明確な利点はなかった。食事の定義の不統一、研究数の少なさが限界で、標準化された定義・腸内細菌叢評価・患者中心アウトカムを備えた多施設試験が求められる。",
+      "take_home": [
+        "好中球減少食は、自由食・食品衛生ベースの食事と比べて全感染を減らさなかった（RR 1.08、RCTのみでも有意差なし）。",
+        "急性消化管GVHDはむしろ多い可能性（RR 1.86、ただし3研究295例と少数）。腸内細菌叢への影響が仮説として挙がる。",
+        "厳格な食事制限より『食品衛生の徹底』が現実的な選択肢になりうるが、小児に特化した質の高い試験はまだ少なく、施設方針と原著の確認を。"
+      ]
+    },
+    {
+      "pmid": "43137653",
+      "title": "Differential efficacy and safety of ruxolitinib in primary versus secondary hemophagocytic lymphohistiocytosis: a systematic review and meta-analysis.",
+      "journal": "Annals of Hematology",
+      "date": "2026-09-12 (PubMed 収載 2026-12 週)",
+      "authors": "Ding Z, Zhang Z, Dou Y, et al. (Children's Hospital of Chongqing Medical University)",
+      "type": "Systematic review & single-arm meta-analysis (83 studies, 542 patients; 27 single-arm trials/cohorts + 56 case reports/series; PROSPERO CRD42025639580)",
+      "doi": "10.1007/s00277-026-07274-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137653/",
+      "one_line": "HLHに対するルキソリチニブを含む治療の統合奏効率は87.2%。一次性HLHで100%、二次性で82.4%と高いが、RCTはなく単群研究・症例報告中心のエビデンス。",
+      "summary": "JAK1/2阻害薬ルキソリチニブ（RUX）を一次性（pHLH）・二次性（sHLH）血球貪食性リンパ組織球症で比較した単群メタ解析。RCTは存在せず、83研究542例（単群試験・コホート27、症例報告/シリーズ56）を統合。統合全奏効率87.2%（95%CI 80.8–92.7%）、pHLH 100% vs sHLH 82.4%（p=0.005）。全生存率は2か月91.6%、6か月81.6%、1年73.9%で、2か月生存はpHLHが高かった（100% vs 87.7%）。症例報告を除いた感度分析でも結果は頑健。主な有害事象は感染9.3%、好中球減少7.5%、肝機能障害7.0%で、pHLHでは膵障害と重度の血液毒性が多かった。出版バイアスや患者背景・併用療法の異質性（1年生存のI²=76.9%）が大きく、比較試験が必要。",
+      "take_home": [
+        "ルキソリチニブを含む治療の統合奏効率は87.2%、一次性HLHで100%、二次性で82.4%。",
+        "1年生存率は73.9%で時間とともに異質性が大きくなる。単群研究と症例報告中心で、出版バイアスの影響に注意。",
+        "感染・好中球減少・肝障害が主な有害事象。一次性では膵障害や重い血液毒性にも注意。標準治療との比較試験と移植までの橋渡しでの位置づけ検証が課題。"
+      ]
+    },
+    {
+      "pmid": "43136184",
+      "title": "CEP72 rs924607 shows limited evidence of association with vincristine-induced peripheral neuropathy in Mexican children with acute lymphoblastic leukemia: a case-control study and pediatric systematic review and meta-analysis.",
+      "journal": "Pharmacogenomics",
+      "date": "2026-12-04",
+      "authors": "Baroja MFM, Macías MS, Hernández CG, et al. (Instituto Politécnico Nacional, Durango, Mexico)",
+      "type": "Case-control study (43 patients) + pediatric systematic review & meta-analysis (10 studies, 1,416 patients; PROSPERO CRD420261370640)",
+      "doi": "10.1080/14622416.2026.2771125",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136184/",
+      "one_line": "小児ALLのビンクリスチン誘発末梢神経障害と CEP72 rs924607 の関連は、メキシコ人コホートでも小児10研究の統合でも有意ではなかった（OR 1.75、p=0.06）。",
+      "summary": "ビンクリスチン誘発末梢神経障害（VIPN）の薬理遺伝学的予測因子として提唱された CEP72 rs924607 を検証。メキシコ人小児ALL 43例の症例対照研究では11例（25.6%）がVIPNを発症し、劣性・共優性・優性いずれのモデルでも関連なし。PRISMA準拠・PROSPERO登録の小児限定メタ解析（10研究1,416例）でも OR 1.75（95%CI 0.98–3.12、p=0.06、I²=49%）と有意ではなかった。自験コホートが小さく検出力が限られること、研究間でVIPNの定義・評価方法・人種構成が異なることが限界。遺伝子と臨床因子を統合した大規模多施設研究が必要とされる。",
+      "take_home": [
+        "CEP72 rs924607 と VIPN の関連は、自験43例でも小児10研究1,416例の統合でも有意ではなかった（OR 1.75、95%CI 0.98–3.12）。",
+        "信頼区間は上側に広く『関連なし』と断定はできない。自験例は小規模で、VIPNの定義や人種構成の違いによる異質性（I²=49%）がある。",
+        "現時点でこの1つの多型だけを根拠にビンクリスチン投与量を調整する根拠は弱い。臨床的な神経症状の観察が引き続き基本。"
+      ]
+    }
+  ],
+  "not_selected_this_week": [
+    {"pmid": "43142548", "title": "CAR T-cell Therapy Beyond Pediatric Leukemia: A Comparison to the Central Nervous System and Solid Tumor CAR T-cell Experience.", "journal": "Current Oncology Reports", "reason": "小児CNS・固形腫瘍CAR-Tの良質なナラティブレビューだが定量データが少ないため、今回は統合解析を優先。次号以降の候補。"},
+    {"pmid": "43127390", "title": "Hydroxyurea dosing in sickle cell anemia: a systematic review, dose-response meta-analysis, and population-level benefit-risk assessment.", "journal": "BMC Pediatrics", "reason": "前号でヒドロキシウレアの精密投与を扱ったため重複回避。"},
+    {"pmid": "43112038", "title": "Beyond Defervescence: Algorithm-Guided Therapy Restrains Resistance and Antibiotic Escalation in Pediatric High-Risk Febrile Neutropenia.", "journal": "Asian Pacific Journal of Cancer Prevention", "reason": "小児発熱性好中球減少のRCTだが58例と小規模で、主要評価項目で差がなかったため見送り。"},
+    {"pmid": "43122738", "title": "The Pediatric Oncology Journey Within the Accelerated Approval Program: Fast Tracking Hope or Further Widening the Gap?", "journal": "Pediatric Blood & Cancer", "reason": "米国FDA制度の政策レビューで、臨床データ中心の今号の構成から外した。"},
+    {"pmid": "43126495", "title": "Ewing sarcoma in newborns and infants in the first year of life: a comprehensive review of the literature.", "journal": "Expert Review of Anticancer Therapy", "reason": "希少集団の文献レビューで症例報告中心のため優先度を下げた。"}
+  ],
+  "disclaimer": "本資料は PubMed の書誌情報・抄録に基づく情報提供であり、医学的助言ではありません。必ず原著（PMID/DOI）をご確認ください。"
+}
