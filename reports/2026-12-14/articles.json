@@ -1,0 +1,117 @@
+{
+  "issue_date": "2026-12-14",
+  "show_name": "週刊・小児血液腫瘍ラジオ",
+  "format": {
+    "style": "2話者の対話形式（ナオ×マキ先生）",
+    "topics": 3,
+    "take_home_per_topic": 3
+  },
+  "search": {
+    "query": "設定欄クエリはMCPの演算子上限(20)を超えるため、腫瘍・移植系と血液疾患系の2つに分割し、Review/RCT/Clinical Trial/Guideline で絞り込み（前号と同方式）",
+    "datetype": "edat",
+    "date_from": "2026-12-07",
+    "date_to": "2026-12-14",
+    "hits_unfiltered_combined": 297,
+    "hits_oncology_filtered": 32,
+    "hits_hematology_filtered": 25,
+    "unique_candidates_reviewed": 48
+  },
+  "selected": [
+    {
+      "pmid": "43171258",
+      "title": "Next steps for treatment of pediatric ALL in the era of frontline chemo-immunotherapy.",
+      "journal": "Hematology. American Society of Hematology. Education Program",
+      "date": "2026-12-11",
+      "authors": "Goldman JW, Mangnum DS, McNeer JL, O'Brien MM, et al. (University of Michigan ほか)",
+      "type": "Review (ASH Education Program)",
+      "doi": "10.1182/hematology.2026000858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171258/",
+      "one_line": "初期治療へのブリナツモマブ導入で小児B-ALLは免疫療法時代へ。次はイノツズマブ/CAR-Tの位置づけと、免疫療法を足がかりに化学療法を減らして毒性・負担を下げること。",
+      "summary": "小児B-ALL治療は、初期治療にブリナツモマブを組み込むことで年齢層をまたいで無病生存・全生存が改善したランドマーク試験を経て、化学療法単独から免疫療法時代へ移行した。初期免疫療法はすでに治療の柱とおおむね見なされている。進行中の試験は、イノツズマブ オゾガマイシンやCAR-T細胞療法の初期治療での役割、治療成績を損なわずに化学療法の構成要素を省けるか、そして治療関連毒性・負担への影響を検証する。著者らは、今後の試験で免疫療法を最適化するだけでなく、従来の抗がん剤への依存を減らして治療関連毒性を大きく下げる方向へパラダイムを変えるべきだと提言する。",
+      "take_home": [
+        "初期治療へのブリナツモマブ追加は年齢層をまたいで無病生存・全生存を改善し、小児B-ALL治療の柱になりつつある。",
+        "次の焦点はイノツズマブ・CAR-Tの初期治療での役割と、化学療法を成績を落とさず減らせるか。",
+        "目標は『治す』に加え『毒性と負担を減らす』こと。具体的な減量は試験段階であり、現行プロトコルと原著の確認を。"
+      ]
+    },
+    {
+      "pmid": "43161403",
+      "title": "Brentuximab vedotin combined with risk-adapted chemoimmunotherapy for Hodgkin's lymphoma in Chinese children: a single-center, nonrandomized controlled study.",
+      "journal": "Annals of Hematology",
+      "date": "2026-09-21 (PubMed 収載 2026-12 週)",
+      "authors": "Duan Y, Gao H, Li N, Jin L, et al. (Beijing Children's Hospital, Capital Medical University)",
+      "type": "Prospective, non-randomized, risk-stratified phase II study (single center, n=61)",
+      "doi": "10.1007/s00277-026-07273-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161403/",
+      "one_line": "小児古典的ホジキンリンパ腫61例で、BV＋リツキシマブ＋リスク適応化学療法によりCMR 88.5%、EFS 96.7%、OS 100%、約87%が放射線照射を回避（中央値24か月）。",
+      "summary": "2022年10月〜2026年1月に新規診断された小児cHL 61例（中間リスク13例、高リスク48例）に、ブレンツキシマブ ベドチン（BV）とリツキシマブをリスク適応化学療法に組み合わせた前向き非ランダム化第2相試験。化学免疫療法終了時のCMRは88.5%、早期良好反応（RER）83.6%、86.9%がinvolved-field放射線を回避。追跡中央値24か月（9〜35か月）でEFS 96.7%、OS 100%。毒性はG1-2骨髄抑制8.2%、G2末梢神経障害2例、BVへのG2アレルギー1例。再発例も従来化学療法での再治療が有効。12か月以上追跡の52例でIgG、B細胞数は正常範囲。単施設・非ランダム化・小規模で追跡が短く、大規模コホートでの検証が必要。",
+      "take_home": [
+        "BV＋リツキシマブ＋リスク適応化学療法で、61例中88.5%がCMR、EFS 96.7%・OS 100%（追跡中央値24か月）。",
+        "約87%が放射線照射を回避でき、晩期合併症を減らす戦略として期待される。",
+        "単施設・非ランダム化・短期追跡の予備的データ。標準治療を変える根拠には大規模・長期の検証が必要で、原著の確認を。"
+      ]
+    },
+    {
+      "pmid": "43162173",
+      "title": "Neuroimaging Correlates of Chemotherapy-Related Cognitive Impairment in Pediatric Hematologic Cancer Survivors: A Systematic Review.",
+      "journal": "Pediatric Blood & Cancer",
+      "date": "2026-12-09",
+      "authors": "Muir ER, Nandi S, Vichare A, Henry SS, et al. (Department of Radiology, University of North Carolina)",
+      "type": "Systematic review (qualitative; structural MRI, DTI, task fMRI, resting-state fMRI)",
+      "doi": "10.1002/1545-5017.70886",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162173/",
+      "one_line": "小児血液がんサバイバーでは化学療法後に灰白質・白質の体積減少、白質微細構造異常、脳ネットワークの変化がMRIで示され、認知機能低下と関連。ただし方法の不統一が大きい。",
+      "summary": "化学療法を受けた小児血液がんサバイバーの多モダリティMRI研究を質的に統合し、神経認知アウトカムと照合。構造MRIでは全体・局所の灰白質体積減少、白質体積減少、白質高信号の増加。DTIでは主要白質路の異方性低下・拡散性増加といった広範な微細構造異常。機能的MRIでは実行機能・ワーキングメモリ課題中の賦活変化、安静時の大規模ネットワーク結合の乱れ、ネットワーク効率低下、代償的再編成と解釈される局所的な結合増加。これらは注意、記憶、実行機能、処理速度、学業成績の障害と関連することが多かった。撮像プロトコル・解析法・認知評価・追跡期間の異質性が比較を制限し、標準化された縦断研究による画像バイオマーカーの確立が求められる。",
+      "take_home": [
+        "化学療法後の血液がんサバイバーでは、灰白質・白質の体積減少や白質微細構造の異常がMRIで繰り返し報告されている。",
+        "画像所見は注意・記憶・実行機能・処理速度・学業成績の低下と関連し、長期フォローでの神経心理評価の重要性を示す。",
+        "研究間の方法の違いが大きく、画像を臨床バイオマーカーとして使うには標準化された縦断研究が必要。"
+      ]
+    }
+  ],
+  "not_selected_this_week": [
+    {
+      "pmid": "43171217",
+      "title": "CAR T-cell therapy in pediatric AML: current limitations and emerging opportunities.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "reason": "重要な教育レビューだが、今週は同誌からB-ALLの1本に絞り、テーマ重複を避けた。次号以降の候補。"
+    },
+    {
+      "pmid": "43171192",
+      "title": "Antibody-drug conjugates in pediatric AML: delivering targeted payloads.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "reason": "同上（ASH教育講演の小児AML系）。次号以降の候補。"
+    },
+    {
+      "pmid": "43146314",
+      "title": "Association Between Antibiotic Timing and Clinical Outcomes in Patients With Cancer-Related Febrile Neutropenia: A Systematic Review and Critical Appraisal of Meta-Analytic Evidence.",
+      "journal": "Cureus",
+      "reason": "成人主体で小児データが限られ、定量統合なし。"
+    },
+    {
+      "pmid": "43171200",
+      "title": "Treatment of neutropenia: cytokines and beyond.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "reason": "良質な教育レビューだが、今週は臨床試験・系統的レビューを優先。"
+    },
+    {
+      "pmid": "43159156",
+      "title": "A pharmacological profile of marstacimab-hncq for the treatment of hemophilia A or B in pediatric patients.",
+      "journal": "Expert Rev Clin Pharmacol",
+      "reason": "薬剤プロファイルのレビュー。血友病は次号以降の候補。"
+    },
+    {
+      "pmid": "43173926",
+      "title": "Redefining Pediatric Gliomas: Molecular Classification and the Evolution of Targeted Therapies.",
+      "journal": "Cancers (Basel)",
+      "reason": "ナラティブレビューで新規データなし。"
+    },
+    {
+      "pmid": "43170386",
+      "title": "Cytoreductive Surgery Combined With HIPEC and Intraoperative Radiotherapy in the Treatment of Rhabdomyosarcoma in Children",
+      "journal": "Cancer Rep (Hoboken)",
+      "reason": "小規模報告で一般化が難しい。"
+    }
+  ],
+  "disclaimer": "本資料は PubMed の書誌情報・抄録に基づく情報提供であり、医学的助言ではありません。必ず原著（PMID/DOI）をご確認ください。"
+}
