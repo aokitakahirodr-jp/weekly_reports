@@ -1,0 +1,117 @@
+{
+  "issue_date": "2026-12-21",
+  "show_name": "週刊・小児血液腫瘍ラジオ",
+  "format": {
+    "style": "2話者の対話形式（ナオ×マキ先生）",
+    "topics": 3,
+    "take_home_per_topic": 3
+  },
+  "search": {
+    "query": "設定欄クエリはMCPの演算子上限を超えるため、腫瘍・移植系と血液疾患系の2つに分割し、Review/RCT/Clinical Trial/Guideline で絞り込み（前号と同方式）",
+    "datetype": "edat",
+    "date_from": "2026-12-14",
+    "date_to": "2026-12-21",
+    "hits_unfiltered_combined": 237,
+    "hits_oncology_filtered": 22,
+    "hits_hematology_filtered": 12,
+    "unique_candidates_reviewed": 34
+  },
+  "selected": [
+    {
+      "pmid": "43191466",
+      "title": "TP53 Alterations in Pediatric Acute Lymphoblastic Leukemia: A Systematic Review and Meta-Analysis of Prevalence, Clinical Characteristics, and Prognostic Impact.",
+      "journal": "Pediatric Blood & Cancer",
+      "date": "2026-12-15",
+      "authors": "Saleh LH, Kaddoura R, Dalol AA, Dalol M, Hekmat M, et al. (College of Medicine, Qatar University ほか)",
+      "type": "Systematic review & meta-analysis (14 studies, n=3,879)",
+      "doi": "10.1002/1545-5017.70921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191466/",
+      "one_line": "小児ALLのTP53異常は全体で約6%（初発3%、再発14%）とまれだが、再発オッズ約2.6倍・全生存のオッズ低下と関連。MRDに基づくリスク層別へ組み込む前向き検証が提案された。",
+      "summary": "PubMed・Embase・Scopus・Medline を2025年10月21日まで検索し、小児ALLでTP53異常を報告した14研究（TP53検査例3,879例）をランダム効果モデルで統合。全体の頻度は6%（95%CI 3–11%、I²=94%）で、初発時3%（2–4%）に対し再発時14%（5–36%）と再発で濃縮。TP53異常例は10歳未満発症のオッズが低く（OR 0.61）、再発（OR 2.57）・早期再発（OR 2.30）のオッズが高く、無再発生存（OR 0.21）、5年DFS/EFS（OR 0.34）、全生存（OR 0.28）のオッズが低く、死亡のオッズが高かった（OR 4.14）。生存はハザード比ではなく、各研究の追跡時点での二値イベントのオッズ比として統合されている点、検査法・病期・追跡期間の異質性が大きい点に注意。著者らはMRDに基づくリスク層別の中でTP53を前向きに評価することを支持している。",
+      "take_home": [
+        "TP53異常は小児ALLの初発時には約3%とまれだが、再発時には約14%と多く見つかる。",
+        "TP53異常は再発・早期再発のオッズ上昇、全生存のオッズ低下と関連（オッズ比での統合で、ハザード比ではない）。",
+        "異質性が大きく、すぐに治療を変える根拠ではない。MRDと組み合わせたリスク層別での前向き検証が次の課題。"
+      ]
+    },
+    {
+      "pmid": "43189779",
+      "title": "Management and evolving landscapes of ALK+ anaplastic large cell lymphoma and other peripheral T-cell lymphoma in children, adolescents, and young adults.",
+      "journal": "Frontiers in Oncology",
+      "date": "2026-11-30 (PubMed 収載 2026-12 週)",
+      "authors": "Xavier AC, Hoogstra DJ, Lim MS, Cairo MS (Children's Hospital of Alabama ほか)",
+      "type": "Review",
+      "doi": "10.3389/fonc.2026.1897443",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189779/",
+      "one_line": "小児・AYAのALK陽性ALCLは初期治療で生存率70〜80%だが再発が20%超。非ALCLの末梢性T細胞リンパ腫は一部で長期生存40%未満。分子プロファイルと標的薬による精密医療への転換と国際共同研究が鍵。",
+      "summary": "末梢性T細胞リンパ腫（PTCL）は生物学的に多様な非ホジキンリンパ腫群で、小児・思春期・若年成人（CAYA）ではALK陽性未分化大細胞リンパ腫（ALK+ ALCL）が最多。現在の初期治療（強化化学療法、ブレンツキシマブ ベドチン併用の化学免疫療法、化学療法＋ALK阻害薬）で生存率は70〜80%に達するが、標準治療でも再発率は20%を超える。非ALCLのPTCLはまれで、侵襲的な一部の病型では長期生存が40%未満にとどまる。成人ではエピジェネティック修飾薬やJAK/STAT阻害薬がサルベージ・橋渡し治療として可能性を示すが、小児では系統的に検証されていない。著者らは、まれな病型の標準治療を決める国際共同研究、ALCLでの微小播種病変（MDD）や分子バイオマーカーによる層別化の検証、再発・難治例の成績改善を今後の課題として挙げる。",
+      "take_home": [
+        "小児・AYAのALK陽性ALCLは初期治療で生存率70〜80%だが、再発は依然20%を超える。",
+        "ブレンツキシマブ ベドチンやALK阻害薬など標的薬を化学療法に組み込む流れが進み、精密医療へ転換しつつある。",
+        "ALCL以外のPTCLは成績が厳しく、小児での新薬はまだ未検証。国際共同研究と微小播種病変などのバイオマーカー検証が必要。"
+      ]
+    },
+    {
+      "pmid": "43184848",
+      "title": "Developmental origins and clinical translation in myeloid leukemia of Down syndrome: a framework for prioritizing therapeutic vulnerabilities.",
+      "journal": "Blood Research",
+      "date": "2026-12-14",
+      "authors": "Saad AA (Sultan Qaboos University Hospital, Oman)",
+      "type": "Review (clinical-translational framework)",
+      "doi": "10.1007/s44313-026-00185-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184848/",
+      "one_line": "ダウン症候群に伴う骨髄性白血病（ML-DS）は『薬が効きやすいが体は副作用に弱い』という二面性を持つ。胎児期造血とGATA1s変異という発生生物学から、治療候補をエビデンスの成熟度で優先づける枠組みを提案。",
+      "summary": "ML-DSは、白血病細胞の高い化学療法感受性と、宿主（患者）の治療関連毒性への脆弱性が同居する『発生由来の悪性腫瘍』。その起源は胎児肝の造血にあり、21トリソミーによる系統の偏りと、短縮型GATA1sを生む後天的なGATA1切断変異が協調する。減弱した治療で高い初回寛解率が得られる一方、再発後の生存は不良。著者は、治療候補を『治療上の可能性』と『ML-DSに特異的なエビデンスの成熟度』で分類する Therapeutic Prioritization Matrix を提案し、非DSのAMLからの効果の外挿にはリスクがあると強調。GATA1s-DLK1軸のような発生依存性を新たな標的の例に、リポソーム製剤CPX-351は疾患特異的検証と毒性低減の重要性を示す例に、フェンレチニドは機序的妥当性と疾患特異的検証の違いを示すケーススタディとして取り上げる。",
+      "take_home": [
+        "ML-DSは『白血病細胞は薬に弱い、でも患者さんの体も副作用に弱い』という二面性がある。",
+        "初回は減弱治療で高い寛解率が得られる一方、再発後の成績は不良で、新たな治療戦略が必要。",
+        "非DSのAMLでの効果をそのまま当てはめず、ML-DSに特異的なエビデンスで治療を優先づけるべき、という提言（レビューであり原著の確認を）。"
+      ]
+    }
+  ],
+  "not_selected_this_week": [
+    {
+      "pmid": "43198170",
+      "title": "Adolescent and Young Adult Hematopoietic Stem Cell Transplantation Survivors: A Review of Long-Term Complications and Recommended Survivorship Guidelines.",
+      "journal": "J Natl Compr Canc Netw",
+      "reason": "重要なサバイバーシップのレビューだが、抄録が短く具体的データを抄録から紹介しにくい。次号以降の候補。"
+    },
+    {
+      "pmid": "43189141",
+      "title": "Hetrombopag in promoting platelet engraftment after hematopoietic stem cell transplantation: a multicenter, single-arm, phase 2 study.",
+      "journal": "Res Pract Thromb Haemost",
+      "reason": "14歳以上が対象で小児データが限られ、単群試験。"
+    },
+    {
+      "pmid": "43202877",
+      "title": "Research Advances of MNX1 in t(7;12) Infant Acute Myeloid Leukemia: From Molecular Mechanisms to Clinical Translation.",
+      "journal": "Cancer Med",
+      "reason": "基礎寄りのレビュー。乳児AMLは次号以降の候補。"
+    },
+    {
+      "pmid": "43202365",
+      "title": "CAR-T Cell Therapy in Pediatric CNS Tumors: Integrating Tumor Microenvironment and Molecular Biomarkers for Personalized Immunotherapy.",
+      "journal": "Cancer Med",
+      "reason": "ナラティブレビューで新規データなし。"
+    },
+    {
+      "pmid": "43192739",
+      "title": "Clonal evolution and marrow vulnerability after CAR T-Cell therapy: Insights into secondary myeloid neoplasms.",
+      "journal": "Transpl Immunol",
+      "reason": "成人主体のレビュー。"
+    },
+    {
+      "pmid": "43211778",
+      "title": "The Review of Impact of Race and Ethnicity in Hematopoietic Cell Transplantation and Chimeric Antigen Receptor T-Cell Therapy in the United States.",
+      "journal": "Transplant Cell Ther",
+      "reason": "米国中心・成人主体の構造化レビュー。"
+    },
+    {
+      "pmid": "43199200",
+      "title": "Fitusiran: a rebalancing siRNA-based treatment for hemophilia A and B.",
+      "journal": "Ceska Slov Farm",
+      "reason": "薬剤解説のレビュー。血友病は次号以降の候補。"
+    }
+  ],
+  "disclaimer": "本資料は PubMed の書誌情報・抄録に基づく情報提供であり、医学的助言ではありません。必ず原著（PMID/DOI）をご確認ください。"
+}
